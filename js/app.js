@@ -280,11 +280,11 @@ console.log(findSmallestItem([5, 2, 8, 45, 9]));
 
 function addLetterToWords(sentence, letter) {
     sentence = sentence.split(" ");
-    sentence.map((sent) => {
+    sentence = sentence.map((sent) => {
         return sent + letter;
     });
 
-    return sent.join(" ");
+    return sentence.join(" ");
 };
 
 console.log(addLetterToWords("Men dars qilaman", "a"));
